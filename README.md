@@ -9,7 +9,7 @@ The Campus Department Management System enables administrators, faculty members,
 
 The main purpose of this project is to improve the efficiency, transparency, accuracy, and accessibility of departmental management through a secure and user-friendly digital platform.
 
-## Objectives
+## OBJECTIVES
 
 The main objectives of the Campus Department Management System are:
 
