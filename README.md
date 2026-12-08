@@ -1,5 +1,5 @@
 Project name - Campus Department Management System
-## Introduction
+## INTRODUCTION
 
 The **Campus Department Management System (CDMS)** is a web-based application designed to automate and simplify the administrative and academic activities of college departments. The system provides a centralized platform for managing students, faculty members, courses, attendance, notices, assignments, and departmental records efficiently.
 
